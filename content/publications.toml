@@ -1,0 +1,4 @@
+type = "publication"
+title = "Publications"
+description = "Published and accepted research. * Equal contribution; † Corresponding author."
+source = "publications.bib"

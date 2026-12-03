@@ -1,7 +1,7 @@
 # Haozengran Wang — Academic Website
 
-This repository contains the static files for `https://illlab12345.github.io/`.
+This site uses the [PRISM academic homepage builder](https://github.com/xyjoey/PRISM) (MIT License). Its Next.js source and components are retained here; personal details live in `content/` and assets in `public/`.
 
-GitHub Pages should publish from the `main` branch, `/(root)` folder. The site has no build step. To update it, edit the files in this repository and push to `main`.
+GitHub Actions builds the static export and publishes it to [illlab12345.github.io](https://illlab12345.github.io/) on each push to `main`.
 
-The CV is published as `Haozengran_Wang_CV.pdf` and linked from the homepage.
+To edit the site locally, use Node.js 22 or later, run `npm ci`, then `npm run build`. The generated site is in `out/`.

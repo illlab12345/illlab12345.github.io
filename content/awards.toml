@@ -1,0 +1,28 @@
+type = "card"
+title = "Awards"
+description = "Competitions and software copyright."
+
+[[items]]
+title = "Kaggle: Hull Tactical - Market Prediction"
+subtitle = "Team Leader · Top 1.45%"
+date = "2026"
+
+[[items]]
+title = "Kaggle: DRW-Crypto Market Prediction"
+subtitle = "Team Leader · Top 7%"
+date = "2025"
+
+[[items]]
+title = "Asia and Pacific Mathematical Contest in Modeling"
+subtitle = "Team Leader · Second Prize"
+date = "2025"
+
+[[items]]
+title = "WorldQuant Challenge"
+subtitle = "Gold & Expert Level · BRAIN Research Consultant"
+date = "2025"
+
+[[items]]
+title = "Traditional Chinese Medicine Health Management Closed-Loop Ecosystem V1.0"
+subtitle = "Software Copyright Owner · Registration No. 2025SR0701098"
+date = "2025"

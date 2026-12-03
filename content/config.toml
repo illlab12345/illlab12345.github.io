@@ -1,0 +1,72 @@
+[site]
+title = "Haozengran Wang"
+description = "Academic homepage of Haozengran Wang: LLM reasoning, reliable agents, and applied machine learning."
+favicon = "/favicon.svg"
+last_updated = "December 3, 2026"
+
+[author]
+name = "Haozengran Wang"
+title = "Undergraduate Researcher & AI Agent Engineer"
+institution = "Harbin Institute of Technology · emlyon business school · HKU Business School"
+avatar = "/portrait.jpg"
+
+[social]
+email = "2023110936@stu.hit.edu.cn"
+google_scholar = "https://scholar.google.com/citations?user=GbS5rmAAAAAJ&hl=zh-CN"
+orcid = "https://orcid.org/0009-0009-1484-5489"
+github = "https://github.com/illlab12345"
+
+[features]
+enable_likes = false
+enable_one_page_mode = false
+
+[i18n]
+enabled = false
+locales = ["en"]
+default_locale = "en"
+mode = "fixed"
+fixed_locale = "en"
+persist = false
+switcher = false
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Research"
+type = "page"
+target = "research"
+href = "/research"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Experience"
+type = "page"
+target = "experience"
+href = "/experience"
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/awards"
+
+[[navigation]]
+title = "Services"
+type = "page"
+target = "services"
+href = "/services"
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv"
