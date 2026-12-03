@@ -4,7 +4,7 @@ During my undergraduate studies, I have been fortunate to pursue research on **L
 
 Beyond this work, I explore reliable agentic systems and applied machine learning, from quantitative factor discovery to clinical prediction and agricultural risk monitoring.
 
-[View my CV](/Haozengran_Wang_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=GbS5rmAAAAAJ&hl=zh-CN) · [GitHub](https://github.com/illlab12345) · [ORCID](https://orcid.org/0009-0009-1484-5489)
+[View my CV](/Haozengran_Wang_CV_2026-12.pdf) · [Google Scholar](https://scholar.google.com/citations?user=GbS5rmAAAAAJ&hl=zh-CN) · [GitHub](https://github.com/illlab12345) · [ORCID](https://orcid.org/0009-0009-1484-5489)
 
 ### Beyond research
 

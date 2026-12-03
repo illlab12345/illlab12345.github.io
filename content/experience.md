@@ -5,6 +5,6 @@
 
 # Research in practice
 
-**AI Agent Engineer** · Artificial Intelligence Research Institute, HKU Business School · Present  
-**AI Research & Engineering Intern** · Heilongjiang Agricultural Investment Big Data Technology · 2026  
-**Quantitative Research Intern** · CCB Fintech · 2025–2026
+**AI Research Intern (AI Agent Engineering)** · Artificial Intelligence Research Institute, HKU Business School Shenzhen Research Institutes · September 2026–Present  
+**AI Research & Engineering Intern** · Heilongjiang Agricultural Investment Big Data Technology · July–September 2026  
+**Quantitative Research Intern** · Financial Quant Group, CCB Fintech · December 2025–May 2026
